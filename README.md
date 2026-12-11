@@ -19,8 +19,8 @@ To write a program to implement the SVM For Spam Mail Detection.
 ```
 /*
 Program to implement the SVM For Spam Mail Detection..
-Developed by: 212225040125
-Register Number: HEMANTH SAI M 
+Developed by: DEEPAK SUDHARSHAN B
+Register Number: 212225230045
 */
 
 # Importing required libraries
